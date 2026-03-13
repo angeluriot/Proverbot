@@ -27,14 +27,14 @@
 	},
 	"homepage": "https://github.com/angeluriot/Proverbot#readme",
 	"dependencies": {
-		"@types/node": "^20.12.11",
-		"@types/node-schedule": "^2.1.7",
-		"canvas": "^2.11.2",
-		"deepl-node": "^1.13.0",
-		"dotenv": "^16.4.5",
+		"@types/node": "^25.5.0",
+		"@types/node-schedule": "^2.1.8",
+		"canvas": "^3.2.1",
+		"deepl-node": "^1.24.0",
+		"dotenv": "^17.3.1",
 		"forever": "^4.0.3",
 		"node-schedule": "^2.1.1",
-		"twitter-api-v2": "^1.16.4",
-		"typescript": "^5.4.5"
+		"twitter-api-v2": "^1.29.0",
+		"typescript": "^5.9.3"
 	}
 }
