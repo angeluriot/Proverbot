@@ -15,12 +15,13 @@ export function authentication(): void
 }
 
 /**
- * Tweet a image.
- * @param image the image
+ * Tweet an image.
+ * @param image the path of the PNG image
  */
 export async function tweet(image: string): Promise<void>
 {
-	const media_id = await Global.twitter_client.v1.uploadMedia(image);
+	// The v1.1 media upload endpoint was shut down by X, so upload with the v2 one
+	const media_id = await Global.twitter_client.v2.uploadMedia(image, { media_type: 'image/png' });
 
 	await Global.twitter_client.v2.tweet({
 		media: {

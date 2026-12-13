@@ -34,7 +34,7 @@
 		"dotenv": "^17.3.1",
 		"forever": "^4.0.3",
 		"node-schedule": "^2.1.1",
-		"twitter-api-v2": "^1.29.0",
+		"twitter-api-v2": "^1.31.0",
 		"typescript": "^5.9.3"
 	}
 }
