@@ -1,10 +1,10 @@
 import * as deepl from 'deepl-node';
-import { TwitterApiReadWrite } from 'twitter-api-v2';
+import { Client } from '@xdevplatform/xdk';
 
 export class Global
 {
 	static translator: deepl.Translator;		// The DeepL translator
-	static twitter_client: TwitterApiReadWrite;	// The Twitter client
+	static twitter_client: Client;				// The X client
 	static generators: (() => string)[] = [];	// The list of generators
 	static adjectives: Adjective[] = [];		// The list of adjectives
 	static verbs: Verb[] = [];					// The list of verbs

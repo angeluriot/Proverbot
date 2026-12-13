@@ -29,12 +29,12 @@
 	"dependencies": {
 		"@types/node": "^25.5.0",
 		"@types/node-schedule": "^2.1.8",
+		"@xdevplatform/xdk": "0.12.2",
 		"canvas": "^3.2.1",
 		"deepl-node": "^1.24.0",
 		"dotenv": "^17.3.1",
 		"forever": "^4.0.3",
 		"node-schedule": "^2.1.1",
-		"twitter-api-v2": "^1.29.0",
 		"typescript": "^5.9.3"
 	}
 }
